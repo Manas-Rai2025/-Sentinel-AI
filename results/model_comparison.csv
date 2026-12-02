@@ -1,0 +1,4 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1 Score (%),Latency (ms)
+Symbolic AI,90.0,100.0,80.0,88.89,0.042
+Statistical AI,60.0,100.0,20.0,33.33,3.202
+Hybrid AI,90.0,100.0,80.0,88.89,0.001

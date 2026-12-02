@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,false_positive_rate,false_negative_rate,average_latency_ms
+0.9,1.0,0.8,0.8888888888888888,0.0,0.2,0.015100000018719584
